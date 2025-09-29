@@ -1,0 +1,33 @@
+# Africans Talking API - Essential Requirements
+# Only the core packages needed for basic Africans Talking API integration
+
+# Core Africans Talking SDK
+africastalking==1.2.7
+
+# HTTP Requests (for custom API calls if needed)
+requests>=2.31.0
+
+# Environment Management (for API keys and configuration)
+python-dotenv>=1.0.0
+
+# Logging (better than built-in logging)
+loguru>=0.7.0
+
+# Data Validation (for API requests/responses)
+pydantic>=2.0.0
+
+# Error Handling and Retry (for robust API calls)
+tenacity>=8.2.0
+
+# Date/Time Handling (for timestamps and scheduling)
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# JSON Schema Validation (for API response validation)
+jsonschema>=4.17.0
+
+# Security (for JWT and authentication)
+PyJWT>=2.8.0
+
+# Phone Number Validation (for SMS operations)
+phonenumbers>=8.13.0
